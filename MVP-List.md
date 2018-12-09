@@ -9,21 +9,25 @@ Clevernote is created with love and React, Redux, Rails, and PostgreSQL.
 
 ## 2. New account creation, login, and guest/demo login (12/11/2018, 2 days)
 • Users can sign up, sign in, log out
+
 • Users can use a demo login to try the site
+
 • Users can't use access notes without logging in
 
 ## 3. Notes 
 • Logged in users can create and view notes.
 
 ## 4. Rich Text Editing 
-• Logged in users can edit notes in a rich text WYSIWYG editor (targeting [https://quilljs.com/] (Quill library)).
+• Logged in users can edit notes in a rich text editor (using https://quilljs.com/).
 
 ## 5. Notebooks 
 • Logged in users can save notes to notebooks.
+
 • Logged in users can browse and view notebooks.
 
 ## 6. Tags 
 • Logged in users can add and view tags on a note.
+
 • Logged in users can view notes by tag.
 
 ## 7. Production README
