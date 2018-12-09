@@ -25,6 +25,12 @@ The following routes, defined in Main, will render components
 
       • SessionForm
 
+    • /notes
+
+      • NoteIndex
+
+      • NoteShow
+
     • /notes/new
 
       • NoteShow  
