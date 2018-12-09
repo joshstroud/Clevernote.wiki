@@ -1,6 +1,6 @@
 # Frontend Routes
 
-Our components are organized as follows:
+The components are organized as follows:
 
 
     • Root
@@ -12,7 +12,7 @@ Our components are organized as follows:
       • Main
 
 
-The following routes, defined in Main, will render components
+The following routes, defined in Main, will render components:
 
 
     • /
