@@ -1,5 +1,7 @@
 Welcome to the Clevernote wiki!
 
+[Visit the live site](#)
+
 # Clevernote Design Documents
 • [MVP List](https://github.com/joshstroud/Clevernote/wiki/MVP-List)
 
