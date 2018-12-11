@@ -4,11 +4,11 @@ The components are organized as follows:
 
 - `Root`
 
-- `App`
+  - `App`
 
-  - `SideNav`
+    - `SideNav`
 
-  - `Main`
+    - `Main`
 
 The following routes, defined in Main, will render components:
 
