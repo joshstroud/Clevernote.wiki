@@ -7,24 +7,22 @@
         title: "Steve Jobs Speaks at Stanford Commencement",
         body: "The only way to be truly satisfied is to do what you believe is great work. And the only way to do great work is to love what you do.",
         notebookId: 1,
-        authorId: 1,
-        taggingId: [1, 2]
-      }, 
+        authorId: 1
+      },
       2: {
         id: 1,
         title: "Lessons from Benjamin Franklin: An American Life",
         body: "To endeavor to speak truth in every instance; to give nobody expectations that are not likely to be answered, but aim at sincerity in every word and action.",
         notebookId: 2,
-        authorId: 2,
-        taggingId: [3, 4]
-      }, 
+        authorId: 2
+      },
     },
     notebooks: {
       1: {
         id: 1,
         title: "Silicon Valley Heros",
         ownerId: 1
-      }, 
+      },
       2: {
         id: 2,
         title: "American Heros",
@@ -81,7 +79,7 @@
     notebook: ["Notebook name cannot be blank"],
     note: ["Note title cannot be blank"]
   },
-  session: { 
+  session: {
     currentUser {
       id: 25,
       username: joshstroud
