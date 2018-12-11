@@ -2,67 +2,64 @@
 
 The components are organized as follows:
 
+- Root
 
-    • Root
+- App
 
-    • App
+  - SideNav
 
-      • SideNav  
-
-      • Main
-
+  - Main
 
 The following routes, defined in Main, will render components:
 
+- /
 
-    • /
+- /login
 
-    • /login
+  - SessionForm
 
-      • SessionForm
+- /signup
 
-    • /signup
+  - SessionForm
 
-      • SessionForm
+- /notes
 
-    • /notes
+  - NoteIndex
 
-      • NoteIndex
+  - NoteShow
 
-      • NoteShow
+- /notes/new
 
-    • /notes/new
+  - NoteShow
 
-      • NoteShow  
+- /notes/:noteId
 
-    • /notes/:noteId
+  - NoteIndex
 
-      • NoteIndex
+  - NoteShow
 
-      • NoteShow
+- /notebooks/
 
-    • /notebooks/
+  - NotebooksIndex
 
-      • NotebooksIndex
+- /notebooks/:notebookId
 
-    • /notebooks/:notebookId
+  - NoteIndex
 
-      • NoteIndex
+  - NoteShow
 
-      • NoteShow
+- /notebooks/new
 
-    • /notebooks/new
+  - NotebooksIndex
 
-      • NotebooksIndex
+  - NotebookNewModal
 
-      • NotebookNewModal
+- /tags
 
-    • /tags
+  - TagIndex
 
-      • TagIndex
+- /tags/:tagId
 
-    • /tags/:tagId
+  - NoteIndex
 
-      • NoteIndex
-
-      • NoteShow
+  - NoteShow
