@@ -1,6 +1,6 @@
 Welcome to the Clevernote wiki!
 
-[Visit the live site](#)
+[Visit the live site](https://clevernote-josh-stroud.herokuapp.com/)
 
 # Clevernote Design Documents
 • [MVP List](https://github.com/joshstroud/Clevernote/wiki/MVP-List)
