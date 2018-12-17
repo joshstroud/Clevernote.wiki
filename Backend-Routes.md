@@ -33,9 +33,9 @@ data of all notes
 
 •  ```POST /api/notebooks ``` - create a notebook
 
-•  ```PATCH /api/notebooks/:noteId ``` - edit a notebook
+•  ```PATCH /api/notebooks/:notebookId ``` - edit a notebook
 
-•  ```DELETE /api/tags/:noteId ``` - remove a note
+•  ```DELETE /api/notebooks/:notebookId``` - remove a note
 
 ### tags
 •  ```GET /api/tags ``` - return all tags
