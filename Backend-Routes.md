@@ -33,7 +33,7 @@ data of all notes
 
 •  ```PATCH /api/notebooks/:notebookId ``` - edit a notebook
 
-•  ```DELETE /api/notebooks/:notebookId``` - remove a note
+•  ```DELETE /api/notebooks/:notebookId``` - remove a notebook
 
 ### tags
 •  ```GET /api/tags ``` - return all tags
