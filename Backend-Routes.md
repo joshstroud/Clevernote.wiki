@@ -27,9 +27,9 @@ data of all notes
 ### notebooks
 •  ```GET /api/notebooks ``` - return all notebooks
 
-•  ```GET /api/notebooks/:notebookId/notes ``` - returns list of notes for specified notebook 
+•  ```GET /api/notebooks/:notebookId/ ``` - returns list of notes for specified notebook 
 
-•  ```GET /api/notebooks/:notebookId/notes/:noteId ``` - returns a single note for specified notebook 
+•  ```GET /api/notebooks/:notebookId/:noteId ``` - returns a single note for specified notebook 
 
 •  ```POST /api/notebooks ``` - create a notebook
 
