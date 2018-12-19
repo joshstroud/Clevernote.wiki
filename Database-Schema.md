@@ -59,7 +59,7 @@ Joins table between tags and notes
 | Column Name  | Data Type | Details                        |
 | ------------ | --------- | ------------------------------ |
 | `id`         | integer   | not null, primary key          |
-| `tag_name`   | integer   | not null, indexed, foreign key |
+| `tag_id  `   | integer   | not null, indexed, foreign key |
 | `note_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
