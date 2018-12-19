@@ -43,3 +43,10 @@ data of all notes
 •  ```POST /api/tags/ ``` - create a tag
 
 •  ```DELETE /api/tags/:tagId ``` - remove a tag
+
+### taggings
+•  ```GET /api/taggings ``` - return all taggings
+
+•  ```POST /api/taggings/ ``` - create a tagging
+
+•  ```DELETE /api/taggings/:taggingId ``` - remove a tagging
