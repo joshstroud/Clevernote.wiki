@@ -47,10 +47,11 @@
 | ------------ | --------- | --------------------- |
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
+| `owner_id`   | integer    | not null, integer, foreign_ke y|
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-• A tag has a tagging, and, through tagging, belongs to a note and a user.
+• A tag has a tagging, and belongs to a user. Through tagging, a tag belongs to a note.
 
 ## `Taggings`
 
