@@ -1,6 +1,6 @@
 Welcome to the Clevernote design process wiki!
 
-Browse through the links below to learn about different phases of my design process
+Browse through these links to learn about key deliverables during the design process.
 
 [Visit the live site](https://clevernote.josh-stroud.com/)
 
