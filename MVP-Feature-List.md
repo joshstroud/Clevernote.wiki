@@ -2,7 +2,7 @@
 
  Clevernote is an Evernote clone that allows users to create notes and keep them organized by placing them in notebooks.
 
-Clevernote is created with love and React, Redux, Rails, and PostgreSQL.
+Clevernote is created with love using React, Redux, Rails, and PostgreSQL.
 
 ## 1. New account creation, login, and guest/demo login (12/12/2018, 2 days)
 • Users can sign up, sign in, log out
