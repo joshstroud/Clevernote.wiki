@@ -1,4 +1,6 @@
-Welcome to the Clevernote wiki!
+Welcome to the Clevernote design process wiki!
+
+Browse through the links below to learn about different phases of my design process
 
 [Visit the live site](https://clevernote-josh-stroud.herokuapp.com/)
 
